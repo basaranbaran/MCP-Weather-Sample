@@ -5,7 +5,7 @@
 ---
 
 <a name="türkçe"></a>
-## �� Türkçe
+## Türkçe
 
 OpenWeatherMap API kullanarak gerçek zamanlı hava durumu verisi sağlayan [Model Context Protocol (MCP)](https://modelcontextprotocol.io) sunucusu.
 
@@ -243,7 +243,7 @@ npm start
 ---
 
 <a name="english"></a>
-## �� English
+## English
 
 A [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server providing real-time weather data using the OpenWeatherMap API.
 
